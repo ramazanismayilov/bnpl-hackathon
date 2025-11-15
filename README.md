@@ -1,12 +1,100 @@
-# React + Vite
+# 🚀 BNPL AI – Smart Credit Limit Scoring Frontend  
+AI-powered Buy-Now-Pay-Later Limit Checker • Modern UI • Fintech-Level UX
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Preview](./preview.png)
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌟 Overview
+**BNPL AI** is a modern, high-performance frontend application designed to provide users with **instant, AI-powered BNPL credit-limit evaluations**.
 
-## Expanding the ESLint configuration
+Users can:
+- Register & log in  
+- Request a BNPL credit amount  
+- View AI-simulated approval/denial  
+- See recommended safe limits  
+- Enjoy smooth, gamified, animated UX  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project is ideal for **MVPs, hackathons, fintech demos, and investor pitches**.
+
+---
+
+## 🧠 Key Features
+
+### 🔐 Authentication & Onboarding
+- Animated **login** & **register** modal  
+- Full onboarding fields:  
+  **Full name, Email/Phone, Password, Category, Age, Gender**  
+- Tab switching with smooth Framer Motion transitions  
+- Loading states after form submission  
+
+### 🤖 AI-Simulated Credit Decision Modal
+- Multi-step flow:
+  1. Intro explanation  
+  2. User enters requested amount  
+  3. AI loading spinner (2 seconds)  
+  4. Approval or rejection result  
+- Rejected users get a **lower safe recommended limit**  
+- Approved users see both requested & max available limit  
+
+### 🎨 Premium UI/UX
+- TailwindCSS + custom gradients  
+- Framer Motion animations everywhere  
+- Floating particles, glowing icons, layered effects  
+- Fully responsive for mobile, tablet, desktop  
+
+### 🧩 Modular Architecture
+Organized into clean folders:
+src/
+├── layouts/
+├── pages/
+├── components/
+├── types/
+├── App.tsx
+└── main.tsx
+
+
+---
+
+## 🛠 Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Framework | **React + TypeScript** |
+| Styling | **TailwindCSS** |
+| Animations | **Framer Motion** |
+| Icons | Lucide React & React Icons |
+| State | React Hooks |
+| Build Tool | Vite / CRA |
+
+---
+
+## 📂 Project Structure
+src/
+├── layouts/
+│ ├── Header.tsx
+│ └── Footer.tsx
+├── pages/
+│ ├── Hero.tsx
+│ ├── HowItWorks.tsx
+│ ├── Benefits.tsx
+│ ├── Gamification.tsx
+│ ├── Insights.tsx
+│ └── CallToAction.tsx
+├── components/
+│ ├── LoginModal.tsx
+│ ├── CreditCheckModal.tsx
+├── types/
+│ └── callToAction.type.ts
+├── App.tsx
+└── main.tsx
+
+
+---
+
+## ⚙️ Installation
+```bash
+git clone https://github.com/yourname/bnpl-frontend
+cd bnpl-frontend
+npm install
+npm run dev
