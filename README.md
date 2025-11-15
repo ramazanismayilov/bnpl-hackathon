@@ -1,7 +1,5 @@
 # 🚀 BNPL AI – Smart Credit Limit Scoring Frontend  
-AI-powered Buy-Now-Pay-Later Limit Checker • Modern UI • Fintech-Level UX
-
-![Preview](./preview.png)
+AI-powered Buy-Now-Pay-Later Limit Checker • Modern UI • Fintech
 
 ---
 
@@ -47,9 +45,24 @@ This project is ideal for **MVPs, hackathons, fintech demos, and investor pitche
 Organized into clean folders:
 src/
 ├── layouts/
+│   ├── Header.tsx
+│   └── Footer.tsx
+│
 ├── pages/
+│   ├── Hero.tsx
+│   ├── HowItWorks.tsx
+│   ├── Benefits.tsx
+│   ├── Gamification.tsx
+│   ├── Insights.tsx
+│   └── CallToAction.tsx
+│
 ├── components/
+│   ├── LoginModal.tsx
+│   └── CreditCheckModal.tsx
+│
 ├── types/
+│   └── callToAction.type.ts
+│
 ├── App.tsx
 └── main.tsx
 
@@ -71,24 +84,28 @@ src/
 
 ## 📂 Project Structure
 src/
+│
 ├── layouts/
-│ ├── Header.tsx
-│ └── Footer.tsx
+│   ├── Header.tsx        
+│   └── Footer.tsx        
+│
 ├── pages/
-│ ├── Hero.tsx
-│ ├── HowItWorks.tsx
-│ ├── Benefits.tsx
-│ ├── Gamification.tsx
-│ ├── Insights.tsx
-│ └── CallToAction.tsx
+│   ├── Hero.tsx          
+│   ├── HowItWorks.tsx    
+│   ├── Benefits.tsx      
+│   ├── Gamification.tsx  
+│   ├── Insights.tsx      
+│   └── CallToAction.tsx  
+│
 ├── components/
-│ ├── LoginModal.tsx
-│ ├── CreditCheckModal.tsx
+│   ├── LoginModal.tsx        
+│   └── CreditCheckModal.tsx  
+│
 ├── types/
-│ └── callToAction.type.ts
-├── App.tsx
-└── main.tsx
-
+│   └── callToAction.type.ts  
+│
+├── App.tsx                
+└── main.tsx              
 
 ---
 
